@@ -1,1 +1,0 @@
-1. Mache dich mit dem Framework vertraut
