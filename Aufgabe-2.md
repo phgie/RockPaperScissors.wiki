@@ -1,0 +1,1 @@
+Schreibe eine Klasse "Spieler", die eine Methode zur Rückgabe eines Symbols für Stein, Schere, Papier enthält. Erzeuge zwei Spieler, die gegeneinander spielen und gib das Ergebnis auf der Kommandozeile aus.
