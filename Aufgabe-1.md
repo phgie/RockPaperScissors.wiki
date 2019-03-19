@@ -1,0 +1,1 @@
+Die Main-Methode dient der Ausführung deines ersten Programms. Schreibe eine Methode, die "Hello World" auf der Kommandozeile ausgibt.
