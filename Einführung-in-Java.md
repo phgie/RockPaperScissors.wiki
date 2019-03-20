@@ -1,6 +1,9 @@
 * Klassen und Methoden
 * Objekte, Instanzen, Konstrukturen, statische Klassen und Methoden
 * Klassenvariablen und lokale Variablen
+* Kommentare
+    * // Ich bin ein Kommentar in einer Zeile
+    * /* Ich bin ein Kommentar über mehrere Zeilen */
 * Nützliche Standard-Befehle
     * System.out.println("Ich bin Text");
     * System.out.println(5);
