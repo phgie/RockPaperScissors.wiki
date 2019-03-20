@@ -1,1 +1,0 @@
-Ergänze die in Aufgabe 3 erzeugten Klassen so, dass nicht mehr nur noch die Symbole auf der Kommandozeile erscheinen die gespielt wurden, sondern auch, welcher der beiden Spieler gewonnen hat.
