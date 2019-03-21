@@ -1,0 +1,4 @@
+1. Gib die Zahlen von 1 bis 10 zeilenweise aus. Benutze dafür eine Schleife.
+1. Speichere deinen Namen in einer Variablen. Gib nun jeden Buchstaben einzeln zeilenweise aus. Benutze dafür eine Schleife und die Methode charAt(int) der Klasse String (z.B. "Philipp".charAt(2) gibt 'i' zurück).
+1. Gib die Zahlen von 1 bis 10 zeilenweise aus, aber gib jede Zahl jeweils dreimal aus. Du darfst System.out.println() nur einmal verwenden! Nutze dafür eine Schleife in einer Schleife.
+1. Bei Schleifen muss man aufpassen, dass man nicht "über das Ziel hinaus läuft". Nimm wieder deinen Namen als Variable wie oben, aber lasse die Schleife diesmal weiter laufen. Was wird dir in der Kommandozeile angezeigt? Weißt du, warum das passiert? Warum ist das ein Problem?
