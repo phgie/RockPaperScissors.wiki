@@ -1,4 +1,6 @@
-* Klassen und Methoden
+* Klassen
+    * Eine Klasse ist quasi eine Vorlage. Eine Klasse Auto z.B. kann Eigenschaften eines Autos beschreiben (4 Räder, Motor, ...). Es können dann mehrere "Autos" erstellt werden (auto1, auto2, ...) und jedes dieser Autos ist ein Objekt der Klasse "Auto". Die Autos können sich z.B. in der Farbe unterscheiden.
+* Methoden
 * Objekte, Instanzen, Konstrukturen, statische Klassen und Methoden
 * Klassenvariablen und lokale Variablen
 * Kommentare
