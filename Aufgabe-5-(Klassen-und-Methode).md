@@ -1,0 +1,1 @@
+Schreibe eine Klasse Fahrzeug. Ein Fahrzeug hat eine Farbe, und eine bestimmte Anzahl an Reifen. Schreibe jeweils Methoden, die Werte dafür zurückgibt.
