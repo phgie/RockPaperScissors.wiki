@@ -8,11 +8,11 @@
 1. Einführung in Java (1,5h)
    * P: Was ist Java? (Programmiersprache, Entwicklungsumgebung, Ausgabe auf Bildschirm)
    * H: Einfache Operationen (Mathematische Operationen, Text, Ausgabe auf Kommandozeile, Kommentare, Vergleichen, Variablen usw..
-   * R: Erklärung IntelliJ und Aufgabe 1a
-   * R: weiteren Operationen (if else)
-   * P: Aufgabe 2 (if else)
+   * R: Erklärung IntelliJ und Aufgabe 1
    * R: weitere Operationen (Schleifen)
-   * P: Aufgabe 3 (Schleifen)
+   * P: Aufgabe 2 (Schleifen)
+   * R: weiteren Operationen (if else)
+   * P: Aufgabe 3 (if else)
    * R: weitere Operationen (switch)
    * P: Aufgabe 4 (switch)
    * H: Klassen und Methoden, Erklärspiel von Heiko
