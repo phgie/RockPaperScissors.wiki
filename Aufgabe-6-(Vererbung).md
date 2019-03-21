@@ -6,4 +6,6 @@ Ein Auto hat immer 4 Räder, ein Fahrrad immer 2. Beiden Objekten soll nur noch 
 Auto auto = new Auto("Gelb");
 auto.gibAnzahlRaeder() // soll 4 zurückgeben
 
-Es gibt zwei verschiedene Möglichkeiten, das zu erreichen. Fallen dir beide ein?
+Es gibt verschiedene Möglichkeiten, das zu erreichen. Fallen dir alle ein?
+
+Tipp: Mit super(..) kann man den Konstruktor der übergeordneten Klasse aufrufen.
