@@ -10,23 +10,23 @@
    * H: Einfache Operationen (Mathematische Operationen, Text, Ausgabe auf Kommandozeile, Kommentare, Vergleichen, Variablen usw..
    * R: Erklärung IntelliJ und Aufgabe 1a
    * R: weiteren Operationen (if else)
-   * P: Aufgabe 1b (if else)
-   * R: weitere Opertaionen (Schleifen)
-   * P: Aufgabe 1c (Schleifen)
+   * P: Aufgabe 2 (if else)
+   * R: weitere Operationen (Schleifen)
+   * P: Aufgabe 3 (Schleifen)
    * R: weitere Operationen (switch)
-   * P: Aufgabe 1d (switch)
+   * P: Aufgabe 4 (switch)
    * H: Klassen und Methoden, Erklärspiel von Heiko
-   * P: Aufgabe 2
+   * P: Aufgabe 5
    * P: Besondere Möglichkeiten von Klassen
-   * P: Aufgabe 3
+   * P: Aufgabe 6
    * H: Vererbung
-   * P: Aufgabe 4
+   * P: Aufgabe 7
 1. Framework
    * P: Zur Erinnerung: Erklärung des Frameworks, kleines Mini-Klassen-Diagramm
    * H: Brainstorming mit Ideen zur Rückgabe mehrerer Symbole
-   * P: Aufgabe 5 (Baue Spieler von abstrakter Klasse) , Aufgabe mit Tipps, Ziel: Lasse in der Main-Methode den Spieler 5 Symbole zurückgeben
+   * P: Aufgabe 8 (Baue Spieler von abstrakter Klasse) , Aufgabe mit Tipps, Ziel: Lasse in der Main-Methode den Spieler 5 Symbole zurückgeben
    * Einsammeln der Spieler und erstes Turnier
    * H: Blick auf einen Beispielspieler (Zyklusspieler)
-   * Aufgabe 6: Optimierung des Zyklusspielers, beliebiges Muster
+   * Aufgabe 9: Optimierung des Zyklusspielers, beliebiges Muster
    * Reaktion auf Gegnersymbole (nimmGegnerSymbol)
-   * Aufgabe 7: ...?
+   * Aufgabe 10: ...?
