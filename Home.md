@@ -13,11 +13,9 @@
    * P: Aufgabe 2 (Schleifen)
    * R: weiteren Operationen (if else)
    * P: Aufgabe 3 (if else)
-   * R: weitere Operationen (switch)
-   * P: Aufgabe 4 (switch)
    * H: Klassen und Methoden, Erklärspiel von Heiko
    * P: Aufgabe 5
-   * P: Besondere Möglichkeiten von Klassen
+   * P: Besondere Möglichkeiten von Klassen, Klassenvariablen und Konstruktoren
    * P: Aufgabe 6
    * H: Vererbung
    * P: Aufgabe 7
