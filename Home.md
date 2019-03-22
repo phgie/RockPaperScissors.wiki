@@ -6,25 +6,25 @@
    * Vorstellung von uns
    * Wie heißt du? Wie alt bist du? Hast du schon mal etwas programmiert? Was war das und welche Sprache?
 1. Einführung in Java (1,5h)
-   * P: Was ist Java? (Programmiersprache, Entwicklungsumgebung, Ausgabe auf Bildschirm)
+   * P: Was ist Java? (Programmiersprache, Entwicklungsumgebung, Erklärung IntelliJ, Ausgabe auf Bildschirm)
    * H: Einfache Operationen (Mathematische Operationen, Text, Ausgabe auf Kommandozeile, Kommentare, Vergleichen, Variablen usw..
-   * R: Erklärung IntelliJ und Aufgabe 1
+   * R: Aufgabe 1
    * R: weitere Operationen (Schleifen)
    * P: Aufgabe 2 (Schleifen)
    * R: weiteren Operationen (if else)
    * P: Aufgabe 3 (if else)
    * H: Klassen und Methoden, Erklärspiel von Heiko
-   * P: Aufgabe 5
+   * P: Aufgabe 4
    * P: Besondere Möglichkeiten von Klassen, Klassenvariablen und Konstruktoren
-   * P: Aufgabe 6
+   * P: Aufgabe 5
    * H: Vererbung
-   * P: Aufgabe 7
+   * P: Aufgabe 6
 1. Framework
    * P: Zur Erinnerung: Erklärung des Frameworks, kleines Mini-Klassen-Diagramm
    * H: Brainstorming mit Ideen zur Rückgabe mehrerer Symbole
-   * P: Aufgabe 8 (Baue Spieler von abstrakter Klasse) , Aufgabe mit Tipps, Ziel: Lasse in der Main-Methode den Spieler 5 Symbole zurückgeben
+   * P: Aufgabe 7 (Baue Spieler von abstrakter Klasse) , Aufgabe mit Tipps, Ziel: Lasse in der Main-Methode den Spieler 5 Symbole zurückgeben
    * Einsammeln der Spieler und erstes Turnier
-   * H: Blick auf einen Beispielspieler (Zyklusspieler)
-   * Aufgabe 9: Optimierung des Zyklusspielers, beliebiges Muster
+   * H: Blick auf einen Beispielspieler (Zyklusspieler), Push des ZyklusSpieler nach GIT und Pull durch alle
+   * Aufgabe 8: Optimierung des Zyklusspielers, beliebiges Muster
    * Reaktion auf Gegnersymbole (nimmGegnerSymbol)
-   * Aufgabe 10: ...?
+   * Aufgabe 9: ...?
