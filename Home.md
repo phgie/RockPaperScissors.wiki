@@ -32,6 +32,10 @@
 
 ### Abweichender Plan Samstag
 
+1. Wrap up von Freitag
+1. Musterlösungen der Aufgaben
+1. Rollenspiel von Heiko
 1. Aufgabe 7 (eigenen Spieler erstellen)
 1. Aufgabe 8 (Rückgabe mehrerer Symbole)
-1. Aufgabe 9
+1. Aufgabe 9 (Verbesserung Zyklusspieler)
+1. Aufgabe 10 (Angriffsmuster)
