@@ -28,3 +28,10 @@
    * Aufgabe 8: Optimierung des Zyklusspielers, beliebiges Muster
    * Reaktion auf Gegnersymbole (nimmGegnerSymbol)
    * Aufgabe 9: ...?
+
+
+### Abweichender Plan Samstag
+
+1. Aufgabe 7 (eigenen Spieler erstellen)
+1. Aufgabe 8 (Rückgabe mehrerer Symbole)
+1. Aufgabe 9
