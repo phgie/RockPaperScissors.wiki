@@ -1,4 +1,0 @@
-1. Nimm wieder deine Schleife, die Zahlen von 1 bis 10 ausgibt. Erweitere die Schleife so, dass alle ungeraden Zahlen doppelt ausgegeben werden. Tipp: Eventuell ist der %-Operator hilfreich. ;-)
-1. Multipliziere jetzt alle geraden Zahlen mit 2 bevor du sie jeweils einmal ausgibst, die ungeraden Zahlen sollen nach wie vor doppelt ausgegeben werden. (Also: 1 1 4 3 3 8 5 5 ..)
-1. Speichere deinen Namen in einer Variablen und lass diese in einer Schleife buchstabenweise ausgeben (siehe Aufgabe 2). Gib aber keine Vokale (a, e, i, o, u) aus.
-1. Speichere den String "Hacker School" in einer Variablen. Nutze wie in der vorherigen Aufgabe eine Schleife und 'charAt(int)' um dir die einzelnen Buchstaben anzuschauen. Falls der Buchstabe kein Vokal ist, soll er in einem neuen String gespeichert werden. Lass diesen neuen String dann ausgeben. Als Ausgabe müsste "Hckr Schl" erscheinen. Tipp: Strings lassen sich mit '+' verknüpfen. Aus "Philip" + "p" wird also "Philipp". 
